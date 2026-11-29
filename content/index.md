@@ -36,5 +36,5 @@ Dokumen arsitektur dan *project memory* berikut menjadi rujukan utama sebelum me
 ---
 
 ## Quick Links
+- [DevOps Actions & Workflows](DevOps-Actions.md) — Katalog *reusable GitHub Composite Actions* (`KAnggara/DevOps`).
 - [GitHub Organization](https://github.com/KAnggara)
-- [DevOps Actions](https://github.com/KAnggara/DevOps)
