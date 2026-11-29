@@ -44,7 +44,7 @@ Dokumen ini memetakan komponen dan kapabilitas utama dalam ekosistem infrastrukt
 - **Responsibility**: Manajemen konfigurasi aplikasi berbasis YAML yang dipisahkan berdasarkan lingkungan (`local`, `dev`, `stg`, `prd`) dan disajikan melalui layanan konfigurasi terpusat.
 
 ### Database & Schema Migrations
-- **Responsibility**: Pengelolaan skema dan migrasi database terstruktur menggunakan **Flyway** serta otomasi backup berkala melalui Kubernetes `CronJob` menuju penyimpanan cloud eksternal.
+- **Responsibility**: Pengelolaan skema dan migrasi database terstruktur menggunakan **Flyway** serta otomasi backup berkala melalui Kubernetes `CronJob` menuju penyimpanan cloud eksternal *(repositori `database` hanya bersifat sandbox/eksperimen)*.
 
 ### Event Streaming
 - **Responsibility**: Definisi deklaratif topik **Apache Kafka** untuk arsitektur *event-driven*.
