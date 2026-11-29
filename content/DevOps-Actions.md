@@ -10,7 +10,8 @@ tags:
 
 Koleksi *reusable GitHub Composite Actions* dan skrip orkestrasi untuk mempercepat proses CI/CD—mulai dari *build*, *testing*, *containerization*, *semantic versioning*, *image hygiene*, hingga *Helm deployment* ke Kubernetes.
 
-> **Source Repository**: [github.com/KAnggara/DevOps](https://github.com/KAnggara/DevOps) (MIT License)
+> **Source Repository**: [github.com/KAnggara/DevOps](https://github.com/KAnggara/DevOps) (MIT License — `v1.0.0` / `@latest`)
+> **GitHub Actions Marketplace**: Mendukung *root* `action.yml` (**DevOps Actions Suite**), serta pemanggilan langsung per sub-action menggunakan `@latest` atau `@v1.0.0`.
 
 ---
 
