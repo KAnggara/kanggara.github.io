@@ -4,7 +4,7 @@ title: Architecture Decision Records
 
 # Architecture Decision Records (ADRs)
 
-Dokumen ini mencatat keputusan arsitektur utama ekosistem **KAnggara** secara *append-only*.
+Dokumen ini mencatat keputusan arsitektur utama ekosistem **KAnggara** secara _append-only_.
 
 ---
 
@@ -13,8 +13,8 @@ Dokumen ini mencatat keputusan arsitektur utama ekosistem **KAnggara** secara *a
 - **Status**: Accepted
 - **Date**: 2026-11-26
 - **Context**: Infrastruktur membutuhkan pengelolaan klaster Kubernetes multi-tenant beserta sertifikat TLS otomatis dan ingress routing yang ringkas tanpa lapisan proxy VM tambahan.
-- **Decision**: Menggunakan **ArgoCD** dengan pola *App-of-Apps* untuk mengorkestrasi komponen platform inti dan workload aplikasi berbasis *Shared Single-Chart Pattern*. Seluruh trafik masuk ditangani langsung oleh **Traefik Ingress** dan **Cert-Manager** (`DNS-01`).
-- **Consequences**: Konfigurasi klaster menjadi deklaratif, mendukung *self-healing*, dan mengurangi kompleksitas hop jaringan di depan klaster.
+- **Decision**: Menggunakan **ArgoCD** dengan pola _App-of-Apps_ untuk mengorkestrasi komponen platform inti dan workload aplikasi berbasis _Shared Single-Chart Pattern_. Seluruh trafik masuk ditangani langsung oleh **Traefik Ingress** dan **Cert-Manager** (`DNS-01`).
+- **Consequences**: Konfigurasi klaster menjadi deklaratif, mendukung _self-healing_, dan mengurangi kompleksitas hop jaringan di depan klaster.
 
 ---
 
@@ -34,7 +34,7 @@ Dokumen ini mencatat keputusan arsitektur utama ekosistem **KAnggara** secara *a
 - **Date**: 2026-11-26
 - **Context**: Konfigurasi YAML per environment sebelumnya dilayani oleh Spring Cloud Config Server berbasis JVM yang membutuhkan resource lebih besar.
 - **Decision**: Mengalihkan konsumsi repositori konfigurasi YAML per environment ke layanan konfigurasi yang lebih ringan ([conflect](https://github.com/KAnggara75/conflect)).
-- **Consequences**: Jejak memori (*memory footprint*) komponen konfigurasi lebih efisien dengan pemisahan environment (`local`, `dev`, `stg`, `prd`) yang tetap terjaga.
+- **Consequences**: Jejak memori (_memory footprint_) komponen konfigurasi lebih efisien dengan pemisahan environment (`local`, `dev`, `stg`, `prd`) yang tetap terjaga.
 
 ---
 
@@ -44,7 +44,7 @@ Dokumen ini mencatat keputusan arsitektur utama ekosistem **KAnggara** secara *a
 - **Date**: 2026-11-26
 - **Context**: Platform wiki dinamis sebelumnya membutuhkan server runtime terpisah, sedangkan dokumentasi teknis berbasis Markdown dapat di-publish secara statis.
 - **Decision**: Mengimplementasikan **Quartz** pada `kanggara.github.io` dengan workflow CI/CD otomatis ke GitHub Pages, menggantikan platform wiki berbasis PHP/Laravel.
-- **Consequences**: Hosting gratis, performa tinggi, zero server maintenance, serta mendukung fitur wiki modern (pencarian teks penuh, backlinks, dan *graph view*).
+- **Consequences**: Hosting gratis, performa tinggi, zero server maintenance, serta mendukung fitur wiki modern (pencarian teks penuh, backlinks, dan _graph view_).
 
 ---
 
